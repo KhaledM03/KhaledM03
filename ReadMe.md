@@ -19,10 +19,11 @@ Dual B.S. expected May 2028 · Dean's List · Open to engineering internships
 
 | Project | What it is |
 |---|---|
+| **[SkyWatch](https://github.com/KhaledM03/skywatch)** | A live air-traffic display I built on an ESP32 and a 3.5" touchscreen (C++, FreeRTOS). It pulls ADS-B positions over HTTPS, renders its own map from Census shapes, and lets you tap any plane for details. [Try the web version.](https://mousakhaled.com/#skywatch) |
 | **[engineering-labs](https://github.com/KhaledM03/engineering-labs)** | My best lab work: a 4-bit ALU and Fibonacci display in VHDL on a Nexys A7 FPGA, Thévenin and maximum-power analysis, amplifier design, and a Logisim comparator. Each folder explains what I built and how I tested it. |
 | **[SpeakerMesh](https://github.com/KhaledM03/SpeakerMesh)** | A Windows app (C#/.NET) that plays one audio source through several speakers and lines them up acoustically: it plays chirps, measures their arrival with a microphone using matched filtering, and delays the faster paths. |
 | **[ResetWave](https://mousakhaled.com/work/resetwave)** (case study) | Python and Linux automation I built as a Boingo Wireless intern. It sends commands to wireless controllers over SSH and cut an access-point reset workflow from about 2 hours to 10 seconds. The code is private; the write-up is public. |
-| **[MySite](https://github.com/KhaledM03/MySite)** | My portfolio at [mousakhaled.com](https://mousakhaled.com): Next.js, Playwright tests, accessibility checks, and strict security headers. |
+| **[mousakhaled.com](https://mousakhaled.com)** | My portfolio: Next.js, a live flight-data API route, Playwright tests, accessibility checks, and strict security headers. |
 
 ## Experience
 
@@ -34,7 +35,7 @@ Dual B.S. expected May 2028 · Dean's List · Open to engineering internships
 
 ## Tools
 
-**Hardware and lab:** oscilloscopes · multimeters · function generators · soldering · NI Multisim · MATLAB<br>
+**Hardware and lab:** ESP32 · SPI displays and touch · oscilloscopes · multimeters · function generators · soldering · NI Multisim · MATLAB<br>
 **Digital:** VHDL · Vivado · Nexys A7 FPGA · Logisim · assembly<br>
 **Networking:** Cisco 9800 WLC · access points · Ethernet/PoE · Linux · SSH · Datadog<br>
 **Code:** Python · C++ · C# · JavaScript · React · Next.js · Node.js · Git
